@@ -1,9 +1,12 @@
-with open("image.jpg", "rb") as image:
-    image_data = image.read()
+
+def read_file(filename):
+   
+    
+   with open(filename, "rb") as image:
+      return image.read()
 
 
 
-with open("new_image.jpg", "wb") as copy:
-    print(copy.write(image_data))
+
     
 
